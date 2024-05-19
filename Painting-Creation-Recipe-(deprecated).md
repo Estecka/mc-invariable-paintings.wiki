@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page describes features that have been removed from the core mod since v2.0.
+
 ## Mechanics
 Creation recipe revolves around applying a combination of dyes to a painting, the exact amount of which can be configured in the datapack.
 Combinadics are used to convert a set of dye into a variant. All the dyes used must be of different colours, and their order in the crafting grid does not matter.
